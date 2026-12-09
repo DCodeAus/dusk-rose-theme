@@ -114,6 +114,23 @@ Both use the same colours as the VS Code terminal and PuTTY. Neither needs admin
 **iTerm2:** download [`iterm/Rosé All Night.itermcolors`](iterm/) and double-click it. That adds it to iTerm's colour list. Then go to **Settings › Profiles › Colors › Color Presets…** and choose **Rosé All Night**.
 To switch with your Mac's light/dark mode, tick **Use separate colors for light and dark mode** on that tab. Choose **Rosé All Day** while the light side is selected and **Rosé All Night** while the dark side is selected.
 
+**Ghostty:** copy both theme files into Ghostty's themes folder:
+
+```sh
+mkdir -p ~/.config/ghostty/themes
+cd ~/.config/ghostty/themes
+curl -fsSL "https://raw.githubusercontent.com/DCodeAus/dusk-rose-theme/main/ghostty/Ros%C3%A9%20All%20Night" -o "Rosé All Night"
+curl -fsSL "https://raw.githubusercontent.com/DCodeAus/dusk-rose-theme/main/ghostty/Ros%C3%A9%20All%20Day" -o "Rosé All Day"
+```
+
+Then open Ghostty's config (**Ghostty › Settings…**) and add this line. It switches with your Mac's light/dark mode:
+
+```
+theme = light:Rosé All Day,dark:Rosé All Night
+```
+
+Reload with **Cmd+Shift+,** to apply it.
+
 **Terminal (built-in app):** download [`terminal-app/Rosé All Night.terminal`](terminal-app/) and double-click it. A window opens using it. Then go to **Terminal › Settings › Profiles**, select **Rosé All Night** and click **Default**. The cursor doesn't blink. For comfort, also click **Change…** under Font and pick SF Mono or Menlo at 13pt. Terminal can't switch with light/dark mode, so pick one.
 
 ## Recommended settings
